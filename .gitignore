@@ -1,0 +1,29 @@
+# Ambiente virtuale Python
+.venv/
+venv/
+env/
+
+# Cache Python
+__pycache__/
+*.py[cod]
+*.pyo
+
+# File di log di ultralytics/YOLO
+runs/
+
+# Video di input (troppo grandi per git; scaricabili con yt-dlp come da README)
+data/videos/traffic.mp4
+data/videos/traffic2.mp4
+data/videos/traffic3.mp4
+data/videos/output.mp4
+
+# Dataset HOG+SVM (troppo grande; scaricabile da Kaggle "Udacity Vehicle Detection")
+data/vehicles/
+data/non-vehicles/
+
+# File generati da strumenti di sviluppo
+.idea/
+.vscode/
+*.egg-info/
+dist/
+build/
